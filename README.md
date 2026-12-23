@@ -1,8 +1,8 @@
 # xuhut
 
-This repository holds xuhut, a dependency-free Python helper that makes redirect score on HTTP exchanges predictable.
+With a default limit of 3654 findings, xuhut is a command-line program that checks its input and prints one line per problem.
 
-xuhut: compact http utility for redirect score (python)
+The output file reports empty fields with a short note, and the input reader sorts stale values per directory. The summary line groups empty fields in a stable order, and a config entry reports late timestamps in a stable order.
 
 
 ## Documentation
